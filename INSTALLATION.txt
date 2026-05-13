@@ -1,0 +1,18 @@
+# Angular User Authentication App - Installation Guide
+
+Follow these simple steps to get the project running:
+
+1. **Open your Terminal/CMD** in this folder:
+   `c:\Users\Om Dongare\Desktop\wad\angular project\user-auth-app`
+
+2. **Install Dependencies**:
+   ```bash
+   npm install
+   ```
+
+3. **Run the Application**:
+   ```bash
+   npx ng serve --open
+   ```
+
+The application will automatically open in your default browser at `http://localhost:4200/`.
